@@ -127,6 +127,9 @@ automatic-waste-segregation-arduino/
 ├── LICENSE
 └── README.md
 ```
+## Author
+
+**Akhil Panthangi**
 
 ## License
 
